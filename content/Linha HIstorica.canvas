@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "d091f6798d2abf67",
+      "type": "text",
+      "text": "Sede do inquisidor",
+      "x": -400,
+      "y": -160,
+      "width": 250,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "987db9c8957e4c65",
+      "type": "text",
+      "text": "Caravana - Floresta de Priene",
+      "x": -400,
+      "y": -60,
+      "width": 250,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "6c4c82283d618b9b",
+      "type": "text",
+      "text": "Torre de comunicação",
+      "x": -400,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "80d4e09c468e578e",
+      "type": "text",
+      "text": "Fortaleza do Caos",
+      "x": -400,
+      "y": -260,
+      "width": 250,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "aa3ba9156cd65dc5",
+      "type": "text",
+      "text": "Castelo de Miunte",
+      "x": -400,
+      "y": 140,
+      "width": 250,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "2ecfc29dbf3eb14c",
+      "type": "text",
+      "text": "Sede do inquisidor",
+      "x": -400,
+      "y": 240,
+      "width": 250,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "fb4ebb4baa375b7e",
+      "type": "text",
+      "text": "Cidade de Priene",
+      "x": -400,
+      "y": 340,
+      "width": 250,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "e105edf9d1be79a2",
+      "x": 120,
+      "y": -130,
+      "width": 250,
+      "height": 60,
+      "color": "1",
+      "type": "text",
+      "text": "luta"
+    },
+    {
+      "id": "bb7db77307103a73",
+      "x": 140,
+      "y": 100,
+      "width": 250,
+      "height": 60,
+      "color": "5",
+      "type": "text",
+      "text": "RP"
+    }
+  ],
+  "edges": [
+    {
+      "id": "6e4fc4b42367069b",
+      "fromNode": "80d4e09c468e578e",
+      "fromSide": "bottom",
+      "toNode": "d091f6798d2abf67",
+      "toSide": "top"
+    },
+    {
+      "id": "978c8637e9aa18c1",
+      "fromNode": "d091f6798d2abf67",
+      "fromSide": "bottom",
+      "toNode": "987db9c8957e4c65",
+      "toSide": "top"
+    },
+    {
+      "id": "c590b23e726ec201",
+      "fromNode": "987db9c8957e4c65",
+      "fromSide": "bottom",
+      "toNode": "6c4c82283d618b9b",
+      "toSide": "top"
+    },
+    {
+      "id": "67360ce06580994a",
+      "fromNode": "6c4c82283d618b9b",
+      "fromSide": "bottom",
+      "toNode": "aa3ba9156cd65dc5",
+      "toSide": "top"
+    },
+    {
+      "id": "69b5fa2bb08e4e97",
+      "fromNode": "aa3ba9156cd65dc5",
+      "fromSide": "bottom",
+      "toNode": "2ecfc29dbf3eb14c",
+      "toSide": "top"
+    },
+    {
+      "id": "0b39390ed2e88557",
+      "fromNode": "2ecfc29dbf3eb14c",
+      "fromSide": "bottom",
+      "toNode": "fb4ebb4baa375b7e",
+      "toSide": "top"
+    },
+    {
+      "id": "62e522a9fe986bde",
+      "fromNode": "fb4ebb4baa375b7e",
+      "fromSide": "right",
+      "toNode": "2ecfc29dbf3eb14c",
+      "toSide": "right",
+      "color": "5"
+    },
+    {
+      "id": "682cfb2c56c08f7f",
+      "fromNode": "2ecfc29dbf3eb14c",
+      "fromSide": "left",
+      "toNode": "fb4ebb4baa375b7e",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "9be88ae9c88e2436",
+      "fromNode": "80d4e09c468e578e",
+      "fromSide": "right",
+      "toNode": "e105edf9d1be79a2",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "0bf3627098337a60",
+      "fromNode": "987db9c8957e4c65",
+      "fromSide": "right",
+      "toNode": "e105edf9d1be79a2",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "723c6001df4ee715",
+      "fromNode": "6c4c82283d618b9b",
+      "fromSide": "right",
+      "toNode": "e105edf9d1be79a2",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "9e0f85b76de7ae48",
+      "fromNode": "aa3ba9156cd65dc5",
+      "fromSide": "right",
+      "toNode": "e105edf9d1be79a2",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "35220a4168c5e9ff",
+      "fromNode": "fb4ebb4baa375b7e",
+      "fromSide": "right",
+      "toNode": "e105edf9d1be79a2",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "b5a66324a6b347b4",
+      "fromNode": "d091f6798d2abf67",
+      "fromSide": "right",
+      "toNode": "bb7db77307103a73",
+      "toSide": "left",
+      "color": "5"
+    },
+    {
+      "id": "8a5b767b87dbcd0a",
+      "fromNode": "2ecfc29dbf3eb14c",
+      "fromSide": "right",
+      "toNode": "bb7db77307103a73",
+      "toSide": "left",
+      "color": "5"
+    },
+    {
+      "id": "9c26339c4fdce9bc",
+      "fromNode": "fb4ebb4baa375b7e",
+      "fromSide": "right",
+      "toNode": "bb7db77307103a73",
+      "toSide": "left",
+      "color": "5"
+    }
+  ]
+}
