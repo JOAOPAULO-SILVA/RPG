@@ -1,7 +1,7 @@
 ---
+title: RPG
 share_link: https://share.note.sx/u36z56jc
 share_updated: 2026-12-29T12:19:47-03:00
-title: RPG
 ---
 # Ato 1
 [[O grupo]] vai em missão para retomada da fortaleza do caos ao sul de Miunte, ao chegar lá o grupo encontra tropas da FDP no local, o [[Sargento Operador de Vox Drax]] pede bombardeio antes que pudesse terminar seu pedido as tropas de FDP são atingidas por um bombardeio inimigo e o único sobrevivente é o próprio sargento Drax.
