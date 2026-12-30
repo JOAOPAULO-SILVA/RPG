@@ -1,38 +1,23 @@
-
+# Ronaldo Confiável
 %% col-start %%
 
 %% col-break:37,b:primary %%
 
 ![[Ronaldo_confiavel.png|178]]
 
-%% col-break:63,b:primary %%
-
 > Como não confiar nesse cara?
 
-
-
-
-%% col-end %%
-%% col-start %%
-
-%% col-break:37,b:primary %%
-
+%% col-break:63,b:primary %%
 
 
 Idade: ?
 
----
+Afiliação: Inquisição / contrabandistas de Priene  
 
-Afiliação: Inquisição / contrabandistas de Priene 
+Origem:
 
-%% col-break:63,b:primary %%
-
-Origem: ?
- 
----
+Código vóx:
 
 Observações: Muito confiável e perspicaz
 
-
 %% col-end %%
-___

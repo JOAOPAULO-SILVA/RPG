@@ -1,25 +1,32 @@
 # Alberto Visionário
-![[Alberto_Visionario.png|214]]
-
-> Apesar do Nome não tem poderes de clarividência 
-
 %% col-start %%
 
-%% col-break:45,b:primary %%
+%% col-break:41,b:primary %%
 
 
+![[Alberto_Visionario.png|188]]
 
-Idade:?
+> Apesar do Nome não possui poderes de clarividência 
+
+%% col-break:59,b:primary %%
+
+
+Idade: ?
 
 Afiliação: Inquisição
 
-%% col-break:55,b:primary %%
-
 Origem: ?
+
+Código vóx: Não tem
 
 Observações: Psíquico Sancionado
 
 
+
+
+
+
 %% col-end %%
 ___
-Mesmo sendo um psíquico sancionado age como se recém tivesse descoberto seus poderes, aparentemente a Scholastica falhou durante seu treinamento, ou a inquisição corrompeu sua mente
+Mesmo sendo um psíquico sancionado age como se tivesse recém descoberto seus poderes, aparentemente a Scholastica falhou durante seu treinamento, ou a inquisição corrompeu sua mente
+
